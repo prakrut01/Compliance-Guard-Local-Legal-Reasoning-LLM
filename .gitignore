@@ -1,0 +1,57 @@
+# Virtual Environment
+venv/
+env/
+.venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Model checkpoints and outputs (THIS IS CRITICAL!)
+outputs/
+checkpoints/
+*.pth
+*.pt
+*.h5
+*.model
+*.bin
+*.safetensors
+*.ckpt
+
+# Data files (CSV, JSONL are large!)
+data/formatted/
+data/processed/
+*.csv
+*.jsonl
+*.parquet
+
+# Evaluation results
+evaluation_results/
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large model files
+*.pkl
+*.joblib
