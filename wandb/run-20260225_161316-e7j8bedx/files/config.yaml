@@ -1,0 +1,131 @@
+_wandb:
+    value:
+        cli_version: 0.25.0
+        e:
+            udymlljd9heb7fp6c93j5uulouulehvo:
+                args:
+                    - --model_name
+                    - unsloth/llama-3-8b-bnb-4bit
+                    - --batch_size
+                    - "2"
+                    - --gradient_accumulation_steps
+                    - "4"
+                    - --learning_rate
+                    - "2e-4"
+                    - --num_epochs
+                    - "3"
+                    - --max_seq_length
+                    - "4096"
+                    - --lora_r
+                    - "16"
+                    - --lora_alpha
+                    - "32"
+                    - --use_wandb
+                    - --wandb_project
+                    - compliance_guard
+                codePath: scripts/train_compliance_guard.py
+                codePathLocal: scripts/train_compliance_guard.py
+                cpu_count: 20
+                cpu_count_logical: 40
+                cudaVersion: "12.6"
+                disk:
+                    /:
+                        total: "965944221696"
+                        used: "47277596672"
+                email: prakrutp@iisc.ac.in
+                executable: /data1/home/prakrutp/miniconda3/envs/compliance_guard/bin/python
+                gpu: NVIDIA RTX A5000
+                gpu_count: 2
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 8192
+                      memoryTotal: "25757220864"
+                      name: NVIDIA RTX A5000
+                      uuid: GPU-59ae181b-2f70-1f05-8b9e-c0ff0e5cceb6
+                    - architecture: Ampere
+                      cudaCores: 8192
+                      memoryTotal: "25757220864"
+                      name: NVIDIA RTX A5000
+                      uuid: GPU-83379cf9-0272-cb53-9ff5-f5f3efd99be0
+                host: resiliente-2053
+                memory:
+                    total: "270134861824"
+                os: Linux-6.8.0-90-generic-x86_64-with-glibc2.35
+                program: /data1/home/prakrutp/compliance_guard/scripts/train_compliance_guard.py
+                python: CPython 3.10.19
+                root: /data1/home/prakrutp/compliance_guard
+                startedAt: "2026-02-25T10:43:16.365909Z"
+                writerId: udymlljd9heb7fp6c93j5uulouulehvo
+        m: []
+        python_version: 3.10.19
+        t:
+            "1":
+                - 1
+                - 5
+                - 11
+                - 41
+                - 49
+                - 51
+                - 53
+                - 71
+                - 75
+                - 84
+                - 98
+            "2":
+                - 1
+                - 5
+                - 11
+                - 41
+                - 49
+                - 51
+                - 53
+                - 71
+                - 75
+                - 84
+                - 98
+            "3":
+                - 13
+                - 16
+            "4": 3.10.19
+            "5": 0.25.0
+            "6": 4.57.6
+            "12": 0.25.0
+            "13": linux-x86_64
+batch_size:
+    value: 2
+eval_steps:
+    value: 200
+gradient_accumulation_steps:
+    value: 4
+learning_rate:
+    value: 0.0002
+logging_steps:
+    value: 10
+lora_alpha:
+    value: 32
+lora_dropout:
+    value: 0.1
+lora_r:
+    value: 16
+max_seq_length:
+    value: 4096
+model_name:
+    value: unsloth/llama-3-8b-bnb-4bit
+num_epochs:
+    value: 3
+output_dir:
+    value: outputs/checkpoints
+run_name:
+    value: compliance_guard_20260225_161315
+save_steps:
+    value: 500
+train_file:
+    value: data/formatted/train_formatted.jsonl
+use_wandb:
+    value: true
+val_file:
+    value: data/formatted/validation_formatted.jsonl
+wandb_project:
+    value: compliance_guard
+warmup_steps:
+    value: 50

@@ -11,7 +11,7 @@ __pycache__/
 *.pyd
 .pytest_cache/
 
-# Model checkpoints and outputs (THIS IS CRITICAL!)
+# Model checkpoints and outputs (CRITICAL - these are huge!)
 outputs/
 checkpoints/
 *.pth
@@ -21,6 +21,7 @@ checkpoints/
 *.bin
 *.safetensors
 *.ckpt
+*.msgpack
 
 # Data files (CSV, JSONL are large!)
 data/formatted/
@@ -51,7 +52,3 @@ Thumbs.db
 
 # Jupyter
 .ipynb_checkpoints/
-
-# Large model files
-*.pkl
-*.joblib

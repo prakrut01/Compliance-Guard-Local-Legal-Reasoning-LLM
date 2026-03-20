@@ -1,0 +1,44 @@
+{
+  "model_config": {
+    "base_model": "llama-3-8b",
+    "quantization": "4-bit QLoRA",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.1,
+    "target_modules": [
+      "q_proj",
+      "v_proj",
+      "k_proj",
+      "o_proj"
+    ]
+  },
+  "dataset_config": {
+    "train_path": "/content/compliance_guard_final_20260217_193705/train.parquet",
+    "validation_path": "/content/compliance_guard_final_20260217_193705/validation.parquet",
+    "test_path": "/content/compliance_guard_final_20260217_193705/test.parquet",
+    "total_examples": 8848,
+    "source_distribution": {
+      "legalbench": 3848,
+      "aalap": 3000,
+      "indian_legal": 2000
+    }
+  },
+  "training_config": {
+    "batch_size": 4,
+    "gradient_accumulation_steps": 4,
+    "learning_rate": 0.0002,
+    "num_epochs": 3,
+    "warmup_steps": 100,
+    "logging_steps": 10,
+    "eval_steps": 500,
+    "save_steps": 1000,
+    "max_seq_length": 2048,
+    "optimizer": "paged_adamw_8bit"
+  },
+  "generation_config": {
+    "max_new_tokens": 512,
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "do_sample": true
+  }
+}

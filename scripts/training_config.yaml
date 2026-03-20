@@ -1,0 +1,40 @@
+# config/training_config.yaml
+
+model:
+  name: "unsloth/llama-3-8b-bnb-4bit"
+  max_seq_length: 4096
+  load_in_4bit: true
+
+lora:
+  r: 16
+  alpha: 32
+  dropout: 0.1
+  target_modules:
+    - "q_proj"
+    - "k_proj" 
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+
+training:
+  batch_size: 2
+  gradient_accumulation_steps: 4
+  learning_rate: 0.0002
+  num_epochs: 3
+  warmup_steps: 50
+  logging_steps: 10
+  eval_steps: 200
+  save_steps: 500
+  weight_decay: 0.01
+  optimizer: "adamw_8bit"
+  scheduler: "cosine"
+
+data:
+  train_file: "data/formatted/train_formatted.jsonl"
+  val_file: "data/formatted/validation_formatted.jsonl"
+
+output:
+  dir: "outputs/checkpoints"
+  save_total_limit: 3

@@ -1,0 +1,64 @@
+{
+  "os":  "Linux-6.8.0-90-generic-x86_64-with-glibc2.35",
+  "python":  "CPython 3.10.19",
+  "startedAt":  "2026-02-25T10:34:49.353380Z",
+  "args":  [
+    "--model_name",
+    "unsloth/llama-3-8b-bnb-4bit",
+    "--batch_size",
+    "2",
+    "--gradient_accumulation_steps",
+    "4",
+    "--learning_rate",
+    "2e-4",
+    "--num_epochs",
+    "3",
+    "--max_seq_length",
+    "4096",
+    "--lora_r",
+    "16",
+    "--lora_alpha",
+    "32",
+    "--use_wandb",
+    "--wandb_project",
+    "compliance_guard"
+  ],
+  "program":  "/data1/home/prakrutp/compliance_guard/scripts/train_compliance_guard.py",
+  "codePath":  "scripts/train_compliance_guard.py",
+  "codePathLocal":  "scripts/train_compliance_guard.py",
+  "email":  "prakrutp@iisc.ac.in",
+  "root":  "/data1/home/prakrutp/compliance_guard",
+  "host":  "resiliente-2053",
+  "executable":  "/data1/home/prakrutp/miniconda3/envs/compliance_guard/bin/python",
+  "cpu_count":  20,
+  "cpu_count_logical":  40,
+  "gpu":  "NVIDIA RTX A5000",
+  "gpu_count":  2,
+  "disk":  {
+    "/":  {
+      "total":  "965944221696",
+      "used":  "47277588480"
+    }
+  },
+  "memory":  {
+    "total":  "270134861824"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA RTX A5000",
+      "memoryTotal":  "25757220864",
+      "cudaCores":  8192,
+      "architecture":  "Ampere",
+      "uuid":  "GPU-59ae181b-2f70-1f05-8b9e-c0ff0e5cceb6"
+    },
+    {
+      "name":  "NVIDIA RTX A5000",
+      "memoryTotal":  "25757220864",
+      "cudaCores":  8192,
+      "architecture":  "Ampere",
+      "uuid":  "GPU-83379cf9-0272-cb53-9ff5-f5f3efd99be0"
+    }
+  ],
+  "cudaVersion":  "12.6",
+  "writerId":  "a01y7yxumi9n33deu3clt4gm2b8ohsa1"
+}

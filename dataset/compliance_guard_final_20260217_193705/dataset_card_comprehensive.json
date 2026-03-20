@@ -1,0 +1,76 @@
+{
+  "dataset_name": "Compliance Guard LLM - Final Dataset",
+  "version": "1.0.0",
+  "created": "2026-02-17 19:37:21",
+  "description": "Merged dataset for training Compliance Guard LLM, combining LegalBench (3K), Indian Legal (2K), and Aalap datasets with 20% CoT examples",
+  "total_examples": 8848,
+  "splits": {
+    "train": 7078,
+    "validation": 885,
+    "test": 885
+  },
+  "source_distribution": {
+    "legalbench": 3848,
+    "aalap": 3000,
+    "indian_legal": 2000
+  },
+  "task_distribution": {
+    "interpretation": 2789,
+    "crpc": 2000,
+    "legal_argument": 1090,
+    "legal_summarization": 982,
+    "rhetoric": 552,
+    "issue": 335,
+    "timeline_merging": 259,
+    "contract_modification": 207,
+    "timeline_creation": 152,
+    "contract_drafting": 132,
+    "rule": 101,
+    "conclusion": 71,
+    "legal_issue_spotting": 70,
+    "general_legal_qa": 52,
+    "other_legal": 43,
+    "statute_analysis": 13
+  },
+  "difficulty_distribution": {
+    "easy": 3963,
+    "hard": 3325,
+    "medium": 1560
+  },
+  "cot_statistics": {
+    "avg_cot_score": 3.3279837251356237,
+    "cot_percentage": 38.34764918625678,
+    "cot_distribution": {
+      "0-2": 5394,
+      "2-4": 61,
+      "4-6": 436,
+      "6-8": 1691,
+      "8-10": 1266
+    }
+  },
+  "quality_metrics": {
+    "avg_output_length": 1633.6522377938518,
+    "median_output_length": 154.0,
+    "output_length_std": 2608.233830893948
+  },
+  "columns": [
+    "instruction",
+    "input",
+    "output",
+    "source_dataset",
+    "task_type",
+    "difficulty",
+    "cot_score",
+    "quality_score",
+    "id",
+    "cot_category"
+  ],
+  "file_formats": [
+    "parquet",
+    "jsonl",
+    "csv"
+  ],
+  "recommended_usage": "Fine-tuning Compliance Guard LLM for legal compliance tasks",
+  "license": "MIT",
+  "citation": "@dataset{compliance_guard_2025, title={Compliance Guard LLM Dataset}, year={2025}}"
+}

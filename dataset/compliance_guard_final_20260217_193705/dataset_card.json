@@ -1,0 +1,55 @@
+{
+  "dataset_name": "Compliance Guard LLM - Final Dataset",
+  "created": "20260217_193705",
+  "total_examples": 8848,
+  "splits": {
+    "train": 7078,
+    "validation": 885,
+    "test": 885
+  },
+  "source_distribution": {
+    "legalbench": 3848,
+    "aalap": 3000,
+    "indian_legal": 2000
+  },
+  "task_distribution": {
+    "interpretation": 2789,
+    "crpc": 2000,
+    "legal_argument": 1090,
+    "legal_summarization": 982,
+    "rhetoric": 552,
+    "issue": 335,
+    "timeline_merging": 259,
+    "contract_modification": 207,
+    "timeline_creation": 152,
+    "contract_drafting": 132,
+    "rule": 101,
+    "conclusion": 71,
+    "legal_issue_spotting": 70,
+    "general_legal_qa": 52,
+    "other_legal": 43,
+    "statute_analysis": 13
+  },
+  "difficulty_distribution": {
+    "easy": 3963,
+    "hard": 3325,
+    "medium": 1560
+  },
+  "cot_statistics": {
+    "total_cot": 3393,
+    "cot_percentage": 38.34764918625678,
+    "avg_cot_score": 3.3279837251356237
+  },
+  "columns": [
+    "instruction",
+    "input",
+    "output",
+    "source_dataset",
+    "task_type",
+    "difficulty",
+    "cot_score",
+    "quality_score",
+    "id",
+    "cot_category"
+  ]
+}
